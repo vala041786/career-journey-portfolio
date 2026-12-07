@@ -199,6 +199,48 @@ export const projectIndustries: IndustryProjects[] = [
       },
     ],
   },
+  {
+    industry: 'Education',
+    symbol: '🎓',
+    projects: [
+      {
+        name: 'SparkPath',
+        symbol: '⚡',
+        description:
+          'Guides learners through personalized learning paths with AI that adapts to goals, pace, and skill gaps.',
+        impact: 'Helps students and professionals learn faster with clearer next steps.',
+        tags: ['Education', 'Learning', 'AI'],
+      },
+    ],
+  },
+  {
+    industry: 'Automobile',
+    symbol: '🚗',
+    projects: [
+      {
+        name: 'AutoSnap AI',
+        symbol: '📸',
+        description:
+          'Captures and analyzes vehicle photos to surface condition insights, inventory readiness, and listing quality.',
+        impact: 'Speeds up vehicle assessment and improves listing consistency across dealership workflows.',
+        tags: ['Automobile', 'Imaging', 'AI'],
+      },
+    ],
+  },
+  {
+    industry: 'Organizations',
+    symbol: '🧠',
+    projects: [
+      {
+        name: 'Your Company Brain',
+        symbol: '🏢',
+        description:
+          'A shared organizational knowledge brain that connects docs, decisions, and tribal knowledge into one searchable AI layer.',
+        impact: 'Makes company knowledge easy to find, reuse, and act on across teams.',
+        tags: ['Organizations', 'Knowledge', 'AI'],
+      },
+    ],
+  },
 ];
 
 /** Flat list for journey timeline and other consumers that need every project */
